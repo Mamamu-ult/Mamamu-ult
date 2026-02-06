@@ -1,0 +1,108 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ขอบคุณคุณครู</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&family=Itim&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon"></div>
+        <h1>สวัสดีครับครู</h1>
+        
+        <p>ถึง <strong>คุณครูที่ผมรักและเคารพ</strong></p>
+        
+        <div class="message">
+           ผมไม่รู้จะให้อะไรคุณครูเลยครับ ผมเลยคิดว่าผมทำในสิ่งที่นักเรียนส่วนใหญ่ทำให้ไม่ได้ดีกว่า ผมเลยทำเว็บนี้ขึ้นมาครับ ผมอยากจะบอกว่าผมขอบคุณมากๆครับที่สอนผมมาตั้งแต่ที่ผมยังไม่รู้เรื่องรู้ราวจนตอนนี้เริ่มรูัเรื่องขึ้นมา อยากขอบคุณมากๆจริงๆครับ  
+           ผมคิดออกแค่นี้ครับ เอาเป็นว่าผมขอขอบคุณครับ</div>
+
+        <p>ด้วยความเคารพรักอย่างสูง</p>
+        
+        <div class="signature">
+            FROM MINNAKAN KUB<br>
+            <span class="footer-heart">❤</span>
+        </div>
+    </div>
+
+</body>
+</html>
+<style>:root {
+    --primary-color: #ffb7b2; /* ชมพูพาสเทล */
+    --secondary-color: #ffdac1; /* ส้มอ่อน */
+    --text-color: #5d5d5d;
+    --bg-color: #f9f9f9;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Sarabun', sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    border-top: 8px solid var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Itim', cursive;
+    color: #d4a5a5;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.8;
+    color: var(--text-color);
+    font-size: 1.1rem;
+}
+
+.message {
+    background: #fff5f5;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 25px 0;
+    border-left: 5px solid var(--primary-color);
+    font-style: italic;
+}
+
+.signature {
+    font-weight: bold;
+    margin-top: 30px;
+    color: #888;
+}
+
+.footer-heart {
+    color: #ff6b6b;
+    animation: beat 1s infinite alternate;
+    display: inline-block;
+}
+
+@keyframes beat {
+    to { transform: scale(1.2); }
+}
+</style>
